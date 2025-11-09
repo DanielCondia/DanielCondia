@@ -68,6 +68,8 @@ const developer = {
 ![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazon-ec2&logoColor=white)
 ![ECS](https://img.shields.io/badge/ECS-FF9900?style=for-the-badge&logo=amazon-ecs&logoColor=white)
 ![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=aws-lambda&logoColor=white)
+![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white)
+![EFS](https://img.shields.io/badge/EFS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![IAM](https://img.shields.io/badge/IAM-FF4F00?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Fargate](https://img.shields.io/badge/Fargate-FF9900?style=for-the-badge&logo=amazon-ecs&logoColor=white)
 
